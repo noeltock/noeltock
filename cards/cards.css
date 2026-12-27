@@ -41,15 +41,23 @@ main { display: block !important; min-height: 0 !important; }
 .stage .demos-module__r6Ff5a__modContext { -webkit-mask-image: none; mask-image: none; }
 .stage .demos-module__r6Ff5a__modBand, .stage .demos-module__r6Ff5a__modPrompt { display: none; }
 
-/* entropy: drop the window chrome and the closing prompt, tighten rows so the whole table and totals fit */
-.stage .demos-module__r6Ff5a__entropy { height: 100%; min-height: 0; max-height: none; }
-.stage .demos-module__r6Ff5a__entropy .demos-module__r6Ff5a__windowBar { display: none; }
-.stage .demos-module__r6Ff5a__entropyBody { padding: 10px 0 0; gap: 6px; }
-.stage .demos-module__r6Ff5a__entropyPrompt { padding: 3px 18px; }
-.stage .demos-module__r6Ff5a__entropyOut { gap: 2px; }
-.stage .demos-module__r6Ff5a__entropyTable { margin: 4px 0; padding: 4px 0; }
-.stage .demos-module__r6Ff5a__entropyRow { padding: 0 10px; }
-.stage .demos-module__r6Ff5a__entropyBody > .demos-module__r6Ff5a__entropyPrompt:last-child { display: none; }
+/* Entropy: storage trends from a fictional 24-scan history. */
+.stage>article.ai-module__B3zMlG__entropyProject{--rule:#393943;--island:#21212a;--body:#b9bac9;--island-ink:#f2f2fa;background:#18181f}
+.entropy-growth{font-family:var(--font-geist-mono),monospace;color:#e8e8f4;background:#121219;border-bottom:1px solid #35343d;box-sizing:border-box;display:block}
+.entropy-growth *{box-sizing:border-box}
+.growth-head,.growth-legend,.growth-axis{display:flex;align-items:center}
+.growth-head{height:49px;padding:1px 18px 0 16px;gap:8px}
+.growth-head img{width:24px;height:24px}
+.growth-head b{font:550 14px var(--font-geist-sans);letter-spacing:-.02em}
+.growth-head span{margin-left:auto;font-size:11px;color:#b2b0c2}
+.growth-legend{padding:0 20px;justify-content:space-between}
+.growth-legend>div{position:relative;padding-left:14px}
+.growth-legend>div:before{content:'';display:block;width:7px;height:7px;position:absolute;top:5px;left:0;background:var(--c);border-radius:50%}
+.growth-legend span{font:450 11.5px/16px var(--font-geist-sans);display:block;color:#bdbbc9}
+.growth-legend strong{font:540 17px/24px var(--font-geist-mono);letter-spacing:-.03em}
+.growth-legend small{font:450 13px var(--font-geist-mono);color:#d3d2de}
+.growth-chart{display:flex;justify-content:center;margin-top:2px}
+.growth-axis{margin:0 20px;justify-content:space-between;font-size:10px;color:#a6a6b7}
 
 /* Shared footer (title, one-liner, link chips): identical compact spacing and type on every card. */
 .stage .ai-module__B3zMlG__captionHeading { padding: 14px 18px 0; }

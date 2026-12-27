@@ -1,3 +1,4 @@
+import { growthCard } from './entropy.mjs';
 // Re-runnable: snapshots the 7 cards from https://noeltock.com/ai (rendered DOM, not SSR source)
 // into cards/index.html + cards/site.css + cards/media/*, so the page renders fully offline.
 import fs from 'node:fs/promises';
@@ -161,7 +162,8 @@ for (const id of IDS) {
     last = m.index + m[0].length;
   }
   parts.push(html.slice(last));
-  cards.push(await rewriteUrls(parts.join(''), PAGE_URL));
+  const local = await rewriteUrls(parts.join(''), PAGE_URL);
+  cards.push(id === 'entropy' ? growthCard(local) : local);
 }
 const doc = `<!doctype html>
 <html lang="en" class="${snap.htmlClass}">
